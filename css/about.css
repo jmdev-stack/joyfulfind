@@ -1,0 +1,73 @@
+a{
+background-color: dimgray;
+color: antiquewhite;
+border-radius: 10px;
+text-align: center;
+text-decoration: none;
+margin: 10px;
+font-size: 20px;
+}
+h1{
+text-align: center;
+font-size: 40px;
+color: antiquewhite;
+background-color: dimgray;
+height: 80px;
+
+}
+
+h1:hover{
+background-color: bisque;
+color: chocolate;
+}
+
+a:hover{
+background-color: bisque;
+color: chocolate;
+}
+
+p{
+font-size: 20px;
+font-style: italic;
+}
+h2{
+font-size: 28px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+padding: 5px;
+
+}
+
+
+
+
+
+
+
+h2:hover{
+    color: chocolate;
+}
+
+p{
+    font-size: 20px;
+    font-style: italic;
+
+}
+
+button{
+font-size: 22px;
+border-radius: 8px;
+
+}
+
+
+
+
+button:hover{
+    background-color: bisque;
+color: chocolate;
+
+}
+
+
+
+

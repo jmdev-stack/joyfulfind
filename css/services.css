@@ -1,0 +1,60 @@
+h1{
+    text-align: center;
+    color: darkred;
+    font-size: 40px;
+
+}
+#Fast{
+    text-decoration: underline;
+    color: darkred;
+
+}
+
+.paragraph{
+    font-weight: bold;
+    font-style: italic;
+    
+
+}
+
+#Membership{
+    background-color: darkgrey;
+    margin: 50px;
+    border-radius: 60px;
+    color: antiquewhite;
+    padding: 30px;
+
+}
+
+#Membership h3{
+    text-align: center;
+    font-size: 30px;
+
+}
+#Membership:hover{
+    background-color: coral;
+}
+
+#vip{
+    display: flex;
+    margin: 50px;
+    gap: 20px;
+
+}
+
+#main{
+    display: flex;
+
+}
+
+.service{
+    margin: 10px;
+    background-color: dimgray;
+    color: antiquewhite;
+    border-radius: 30px;
+    padding: 40px;
+
+}
+.service:hover{
+    background-color: coral;
+}

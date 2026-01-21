@@ -1,0 +1,29 @@
+a{
+    background-color: dimgray;
+    color: antiquewhite;
+margin: 20px;
+font-size: 20px;
+border-radius: 10px;
+text-decoration: none;
+
+}
+a:hover{
+    background-color: bisque;
+    color: chocolate;
+}
+
+
+
+button{
+    border-radius: 8px;
+background-color: dimgray;
+color: antiquewhite;
+
+}
+button:hover{
+    background-color: bisque;
+    color: chocolate;
+}
+
+
+

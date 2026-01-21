@@ -1,0 +1,45 @@
+h1{
+    color: antiquewhite;
+text-align: center;
+font-size: 50px;
+background-color: dimgrey;
+line-height: 100px;
+text-shadow: 5px 5px 8px rgb(179, 245, 204);
+font-weight: bolder;
+
+}
+h1:hover{
+    background-color: bisque;
+    color: chocolate;
+
+
+
+}
+
+p{
+    font-size: 20px;
+    font-style: italic;
+}
+
+img{
+    width: 400px;
+    height: 250px3;
+}
+
+a{
+    background-color: dimgray;
+    margin-right: 20px;
+    font-size:20px ;
+text-decoration: none;
+border-radius: 8px;
+color: antiquewhite;
+}
+a:hover{
+    background-color: bisque;
+    color: chocolate;
+
+
+}
+
+
+
